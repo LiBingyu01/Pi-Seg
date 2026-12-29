@@ -10,7 +10,7 @@
     <img src="https://img.shields.io/badge/AAAI%202027-Accepted-blue?style=for-the-badge">
   </a>
   <a href="https://arxiv.org/abs/2604.15652">
-    <img src="https://img.shields.io/badge/Paper-arXiv%20(v3)-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white">
+    <img src="https://img.shields.io/badge/Paper-arXiv%20-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white">
   </a>
   <a href="https://github.com/LiBingyu01/RSKT-Seg">
     <img src="https://img.shields.io/badge/Series%20V1-AAAI'26%20Oral%20(RSKT--Seg)-2ea44f?style=for-the-badge&logo=github">
